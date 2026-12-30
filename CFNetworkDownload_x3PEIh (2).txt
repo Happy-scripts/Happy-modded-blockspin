@@ -1,4 +1,4 @@
--- NEBULA HUB | Block Spin  - OPTIMIZED + PERMANENT
+-- HAPPY HUB | Block Spin  - OPTIMIZED + PERMANENT
 -- Sin sistema de key — carga directa
 -- Loops a prueba de errores (no se rompen con el tiempo)
 -- Optimizado: menos lag, sin freeze, mismas funciones
@@ -327,9 +327,9 @@ end
 local Window = WindUI:CreateWindow({
     Icon = "rbxassetid://74826351036046",
     IconThemed = true,
-    Title = "NEBULA HUB | Block Spin",
-    Author = "by Nebula.lua",
-    Folder = "nebula's",
+    Title = "HAPPY HUB | Block Spin",
+    Author = "by HAPPY.lua",
+    Folder = "HAPPY's",
     Size = UDim2.fromOffset(480, 360),
     MinSize = Vector2.new(400, 300),
     MaxSize = Vector2.new(700, 520),
